@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#6C2BD9</color>
+    <color name="primary_variant">#5F0A87</color>
+    <color name="gradient_start">#7B2FF7</color>
+    <color name="gradient_end">#5F0A87</color>
+    <color name="background">#F6F3FF</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="text_primary">#111111</color>
+    <color name="text_secondary">#6B6B6B</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="error">#E53935</color>
+    <color name="success">#4CAF50</color>
+    <color name="divider">#EEEEEE</color>
+
+    <!-- Dark Mode Colors -->
+    <color name="dark_background">#121212</color>
+    <color name="dark_card_bg">#1E1E1E</color>
+    <color name="dark_text_primary">#FFFFFF</color>
+    <color name="dark_text_secondary">#B0B0B0</color>
+</resources>
